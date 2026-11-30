@@ -1,6 +1,8 @@
 # Documentation
 
 - [Architecture](architecture/README.md): boundaries and cross-cutting decisions.
+- [Standalone-demo integration](architecture/source-demo-integration.md): pinned
+  source findings, adopted/adapted scenarios, and remaining migration work.
 - [Business organizations](business-organizations/README.md): domain context,
   responsibilities, and interfaces.
 - [Security](security/README.md): data and access expectations.

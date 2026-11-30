@@ -22,3 +22,12 @@ shared demo state or broaden access just to make a test pass.
 
 Use small synthetic fixtures. Validation must detect failed or missing inputs
 rather than returning success-shaped empty results.
+
+First implementation target:
+[fire-claim/commercial-churn acceptance cases](../scenarios/fire-claim-commercial-churn/README.md).
+Cover temporal role joins, ambiguous identity quarantine, unaffected-rule and
+unrelated-churn negatives, renewal-level deduplication, access denial through
+every implemented route, repeatable injection, and baseline reset.
+Data-level checks now cover this initial fixture. Access enforcement, actual
+Fabric graph/report behavior, live reset, and freshness services remain future
+tests; local files do not implement those capabilities.
