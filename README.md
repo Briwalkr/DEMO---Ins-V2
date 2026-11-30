@@ -51,15 +51,11 @@ See the [architecture boundaries](docs/architecture/README.md) and
 
 ## Current state
 
-This is not a deployed application. Local deterministic
-[data generation and validation](synthetic-data/README.md) now support
-[Master Customer consolidation](scenarios/master-customer/README.md), shared
-policy numbering, and data-level fire-claim/commercial-churn controls.
-Local review is capped at 100 issued policies and separates mandatory scenario
-cases from exposure-based background sampling. Large volumes are Fabric-only;
-the distributed generation path remains to be implemented.
-No Fabric items, deployment scripts, reports, trained models, or ontology bindings
-have been migrated/deployed. There is no workflow claiming live demo readiness.
+This is a repository scaffold, not a deployed application. No Fabric items,
+data generators, or deployment scripts exist yet. An offline
+[Build manifest check](platform/README.md#enterprise-reference-build-pilot-preflight)
+and its focused tests do not validate or deploy Fabric resources. There is
+deliberately no deployment or CI workflow that claims otherwise.
 
 The eight workspace folders and five scenario folders reserve boundaries;
 they do not imply that anything has been provisioned. Replace a workspace's

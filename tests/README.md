@@ -6,18 +6,15 @@
 | [cross-workspace](cross-workspace/) | Referential integrity, reconciliation, and scenario outcomes |
 | [access](access/) | Intended allow/deny behavior using approved test identities |
 
-Local shared-world tests use Python 3.10+ standard-library `unittest`:
+The offline Build manifest checks use Python's standard `unittest` and Git:
 
-```powershell
-python -m unittest discover -s tests\cross-workspace -p "test_*.py" -v
-python synthetic-data\generators\generate.py
-python synthetic-data\validation\validate.py
+```sh
+python3 -m unittest discover -s tests -p 'test_build_preflight.py' -v
 ```
 
-See the [generation guide](../synthetic-data/README.md) for existing-output
-replacement and [test cases](cross-workspace/test_shared_world.py) for source
-mastering, stable IDs/replay, projections, temporal controls, and output safety.
-No live Fabric/permission tests exist yet.
+These tests check manifest validation and fail-closed dry-run behavior, not
+Fabric access or runtime readiness. See the [platform README](../platform/README.md)
+for prerequisites and limitations.
 
 Keep local checks separate from checks requiring live Fabric access. Live tests
 must identify their target environment and required permissions. Do not mutate
