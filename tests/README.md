@@ -6,8 +6,15 @@
 | [cross-workspace](cross-workspace/) | Referential integrity, reconciliation, and scenario outcomes |
 | [access](access/) | Intended allow/deny behavior using approved test identities |
 
-No executable tests or test framework exist yet. Introduce focused tests with
-the behavior they verify, and document exact commands and prerequisites here.
+The offline Build manifest checks use Python's standard `unittest` and Git:
+
+```sh
+python3 -m unittest discover -s tests -p 'test_build_preflight.py' -v
+```
+
+These tests check manifest validation and fail-closed dry-run behavior, not
+Fabric access or runtime readiness. See the [platform README](../platform/README.md)
+for prerequisites and limitations.
 
 Keep local checks separate from checks requiring live Fabric access. Live tests
 must identify their target environment and required permissions. Do not mutate

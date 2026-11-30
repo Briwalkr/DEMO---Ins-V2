@@ -35,8 +35,10 @@ See the [architecture boundaries](docs/architecture/README.md) and
 ## Current state
 
 This is a repository scaffold, not a deployed application. No Fabric items,
-data generators, deployment scripts, or automated test suites exist yet.
-There is deliberately no deployment or CI workflow that claims otherwise.
+data generators, or deployment scripts exist yet. An offline
+[Build manifest check](platform/README.md#enterprise-reference-build-pilot-preflight)
+and its focused tests do not validate or deploy Fabric resources. There is
+deliberately no deployment or CI workflow that claims otherwise.
 
 The eight workspace folders and three scenario folders reserve boundaries;
 they do not imply that anything has been provisioned. Replace a workspace's
