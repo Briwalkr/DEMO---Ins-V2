@@ -1,0 +1,23 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Generated datasets and local run output; keep generators and config in Git
+synthetic-data/generated/
+synthetic-data/output/
+artifacts/
+test-results/
+
+# Local tooling
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db

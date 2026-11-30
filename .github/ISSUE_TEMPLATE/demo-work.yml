@@ -1,0 +1,57 @@
+name: Demo work
+description: Define a bounded change and its cross-workspace dependencies.
+title: "[Demo]: "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What should the demonstration be able to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: business-function
+    attributes:
+      label: Primary business function
+      options:
+        - Enterprise Reference
+        - Personal Lines
+        - Commercial Lines
+        - Claims
+        - Legal
+        - Actuarial Risk
+        - Finance & Reinsurance
+        - Enterprise Analytics
+        - Platform
+    validations:
+      required: true
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: Scenario
+      options:
+        - Shared / Foundation
+        - Hurricane
+        - Underwriting Profitability
+        - Financial Close
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Boundaries and dependencies
+      description: List affected workspaces, contracts, consumers, and blocking issues.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and validation
+      description: Include measurable evidence needed to mark this work Verified.
+    validations:
+      required: true
+  - type: textarea
+    id: demo-impact
+    attributes:
+      label: Deployment and demo impact
+      description: Note configuration, data seed, deployment order, and reset/rollback needs.
