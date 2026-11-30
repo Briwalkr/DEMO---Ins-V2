@@ -1,0 +1,27 @@
+{
+  "files": {
+    "first_names.json": {
+      "catalog_url": "https://catalog.data.gov/dataset/baby-names-from-social-security-card-applications-national-data",
+      "entries": 10000,
+      "official_url": "https://www.ssa.gov/oact/babynames/names.zip",
+      "period": "1980 births; combined published sex categories",
+      "publisher": "US Social Security Administration",
+      "retrieved_from": "https://raw.githubusercontent.com/wesm/pydata-book/a892791ce5a3831134cfa2989033ecbb9289f1ea/datasets/babynames/yob1980.txt",
+      "sha256": "0aca45173165868da85827a21fe3b837192cc83a5571a2688d05de4b0fb5dcf4",
+      "source_sha256": "8c310a0d9f98addb28760a73465e87e90f06a3c0207de8e0da25b37c0519fe9d"
+    },
+    "last_names.json": {
+      "catalog_url": "https://catalog.data.gov/dataset/2010-decennial-census-of-population-and-housing-surnames",
+      "entries": 10000,
+      "official_url": "https://www2.census.gov/topics/genealogy/2010surnames/names.zip",
+      "period": "2010 Census surnames",
+      "publisher": "US Census Bureau",
+      "retrieved_from": "https://raw.githubusercontent.com/jacobkap/predictrace/dc04ef8d430c13ca777be824fb8fc4c8de48312f/data-raw/Names_2010Census.csv",
+      "sha256": "cf1eb5903f06a758bac00d0d2efcc8d494df0f910ae46269d85fc4c4b0a9aca5",
+      "source_sha256": "b78ee2fc84f67f47bfc2e2895f482ffbfcfedb7d87f265bce04d05642d558fa0"
+    }
+  },
+  "rights": "US federal government aggregate statistics; public domain, not individual records",
+  "schema_version": 1,
+  "selection": "Top 10000 by aggregate count, alphabetical tie-break; exclude placeholders"
+}

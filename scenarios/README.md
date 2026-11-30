@@ -1,12 +1,30 @@
 # Demo scenarios
 
-Reserved stories:
+Runnable local data prerequisite:
+
+- [master-customer](master-customer/README.md): Marketing, Personal, and Commercial
+  source identities -> Enterprise Reference Master Customer/crosswalk -> governed
+  consumer enrichment.
+
+First business vertical slice:
+
+- [fire-claim-commercial-churn](fire-claim-commercial-churn/README.md):
+  settlement rule -> homeowner claim complaint -> shared decision maker ->
+  commercial nonrenewal. Demonstrates identity, ontology, and governed evidence.
+
+Subsequent reserved stories:
 
 - [hurricane](hurricane/)
 - [underwriting-profitability](underwriting-profitability/)
 - [financial-close](financial-close/)
 
-These are placeholders, not executable scenarios. Keep cross-workspace
+Governed sharing is a cross-cutting access story: an agent sees only their book,
+while corporate consumers see approved aggregates. External Partner Exchange is
+future scope, not a ninth workspace.
+
+Master Customer and fire-claim/churn have local data-generation checks; the
+Fabric ontology/report experience and other stories remain designs/placeholders.
+Keep cross-workspace
 orchestration and scenario configuration here, not inside a single workspace's
 sync root.
 

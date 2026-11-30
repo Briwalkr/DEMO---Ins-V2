@@ -17,6 +17,11 @@ branch. Do not connect a workspace to this parent directory.
 These are logical boundaries, not provisioned workspace names or IDs.
 No live connections have been made.
 
+Actual workspace names follow `wksp_Zava_<domain>_<purpose>_<environment>`.
+Use underscores instead of hyphens in workspace-name components, while retaining
+the sync-folder names above. See the
+[environment naming rules](../platform/environments/README.md).
+
 Only Fabric-generated item definitions belong inside a sync directory.
 Remove its `.gitkeep` when adding the first exported item. Do not fabricate item
 definitions merely to populate these folders.

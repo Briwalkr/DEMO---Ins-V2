@@ -24,8 +24,17 @@ internal tables. Record deployment order and migration steps for breaking change
 
 ## Validation
 
-No build, lint, or test commands have been established yet. Do not invent a
-passing command or mark an unimplemented check as successful.
+Local data-generation checks use Python 3.10+ without external packages:
+
+```powershell
+python -m unittest discover -s tests\cross-workspace -p "test_*.py" -v
+python synthetic-data\generators\generate.py
+python synthetic-data\validation\validate.py
+```
+
+For an existing owned output, generation requires explicit `--replace`; see
+[output safety](synthetic-data/README.md). No Fabric runtime or access checks
+are implemented. Do not mark those as successful based on local tests.
 
 Each implementation PR must add or identify its relevant validation command
 and document it in the affected component's README. Validate changed contracts,
@@ -53,7 +62,10 @@ Recommended Project fields (not configured by this scaffold):
 - Business function: Enterprise Reference, Personal Lines, Commercial Lines,
   Claims, Legal, Actuarial Risk, Finance & Reinsurance, Enterprise Analytics,
   or Platform.
-- Scenario: Hurricane, Underwriting Profitability, Financial Close, or Shared.
+- Scenario: Master Customer (prerequisite), Fire Claim / Commercial Churn (first
+  business slice), Hurricane, Underwriting
+  Profitability, Financial Close, Governed Sharing, or Shared. Governed Sharing
+  is initially a cross-cutting validation story, not a separate workspace.
 - Work type: Infrastructure, Data, Security, Analytics, Documentation.
 - Status: Backlog, Ready, In Progress, Blocked, Verified.
 - Target release.

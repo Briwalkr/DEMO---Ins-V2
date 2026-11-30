@@ -31,9 +31,12 @@ body:
       label: Scenario
       options:
         - Shared / Foundation
+        - Master Customer
+        - Fire Claim / Commercial Churn
         - Hurricane
         - Underwriting Profitability
         - Financial Close
+        - Governed Sharing
     validations:
       required: true
   - type: textarea

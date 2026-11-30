@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "seed": 27001,
+  "baseline_date": "2026-01-01",
+  "as_of_date": "2026-09-30",
+  "households": 20,
+  "commercial_buildings": 3,
+  "flagship_portfolio_value_usd": 15000000000,
+  "include_identity_exceptions": true,
+  "population_profile": {
+    "policy_ownership_probability": {"HO": 0.65, "PA": 0.75, "CP": 0.10},
+    "ownership_basis": "Demo assumptions: independent product selection, not measured market penetration.",
+    "claim_models": {
+      "HO": {
+        "annual_frequency": 0.0557,
+        "exposure_unit": "one dwelling-year per policy",
+        "basis": "Triple-I/Verisk weighted 2020-2024 frequency: 5.57 claims per 100 house-years; excludes tenants/condos, AK, TX and PR. National benchmark, not Florida-specific calibration.",
+        "source_url": "https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance",
+        "peril_weights": {"WIND_HAIL": 2.97, "WATER": 1.42, "FIRE": 0.21, "THEFT": 0.11, "OTHER": 0.78, "LIABILITY": 0.09}
+      },
+      "PA": {
+        "annual_frequency": 0.0416,
+        "exposure_unit": "one collision-covered vehicle-year per policy",
+        "basis": "Triple-I/ISO 2024 paid collision claims: 4.16 per 100 earned car-years; excludes MA, MI and PR. Collision-only demo, not all auto claims; one covered vehicle per policy is a demo assumption.",
+        "source_url": "https://www-legacy.iii.org/table-archive/21040",
+        "peril_weights": {"COLLISION": 1}
+      },
+      "CP": {
+        "annual_frequency": 0.04,
+        "exposure_unit": "policy-year",
+        "basis": "Explicit demo assumption, not a published commercial property benchmark. Does not scale risk by building count/value.",
+        "source_url": "",
+        "peril_weights": {"WIND_HAIL": 4, "WATER": 3, "FIRE": 1, "OTHER": 2}
+      }
+    }
+  }
+}

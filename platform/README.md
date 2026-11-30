@@ -19,3 +19,11 @@ Automation must surface failures, support deliberate reruns, and document its
 permissions, prerequisites, exact commands, target selection, and rollback/reset
 impact. Deployment order follows producer/consumer dependencies, not alphabetical
 folder order.
+
+Use separate Build and Demo targets once provisioned; keep Demo stable while
+testing changes in Build. A future Platform Operations workspace does not
+change the location of source automation in this repository.
+
+See the [environment manifest requirements](environments/README.md). Deployment
+pipelines promote supported definitions, not a complete environment snapshot:
+provisioning must handle permissions/settings and seeding must handle data.
