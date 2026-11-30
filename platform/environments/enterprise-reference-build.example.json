@@ -1,0 +1,39 @@
+{
+  "manifest_version": 1,
+  "environment": "Build",
+  "tenant_id": null,
+  "capacity": {
+    "name": "fabcapzavadev",
+    "id": null,
+    "region": null
+  },
+  "workspace": {
+    "key": "enterprise-reference",
+    "name": null
+  },
+  "lakehouse": {
+    "key": "enterprise-reference-lakehouse",
+    "name": null
+  },
+  "owner_id": null,
+  "operator_id": null,
+  "workspace_assignments": [],
+  "capacity_assignments": [],
+  "approval_reference": null,
+  "source": {
+    "commit": null,
+    "review_reference": null,
+    "generator_version": "2.1",
+    "config_schema": 2,
+    "config": {"path": null, "sha256": null},
+    "hierarchy": {"path": null, "sha256": null},
+    "name_catalog": {"path": null, "sha256": null}
+  },
+  "fixture": {
+    "seed": 27001,
+    "baseline_date": "2026-01-01",
+    "as_of_date": "2026-09-30",
+    "households": 20,
+    "local_policy_cap": 100
+  }
+}
