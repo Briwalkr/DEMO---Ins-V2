@@ -3,8 +3,9 @@
 ## Decisions
 
 1. One repository versions the complete demonstration.
-2. Eight business boundaries map to separate Fabric workspaces and separate
-   [sync directories](../../workspaces/README.md). Legal replaces Distribution.
+2. Nine business boundaries map to separate Fabric workspaces and separate
+   [sync directories](../../workspaces/README.md). Distribution remains a
+   business relationship, not a workspace; Legal has its own boundary.
 3. Short-lived branches isolate changes, not business organizations.
 4. Shared contracts, generation, platform automation, and scenario orchestration
    live outside Fabric sync roots.
@@ -16,9 +17,10 @@
 8. The first vertical slice is
    [fire-claim/commercial churn](../../scenarios/fire-claim-commercial-churn/README.md).
    Hurricane follows, rather than driving the initial model.
-9. Keep eight workspaces now. Platform Operations and External Partner Exchange
-   are future boundaries, introduced only for demonstrated ownership, permission,
-   or operational isolation needs.
+9. Marketing has a separate workspace for the planned Campaign Analytics scenario.
+   Platform Operations and External Partner Exchange remain future boundaries,
+   introduced only for demonstrated ownership, permission, or operational
+   isolation needs.
 
 ## Organization versus infrastructure
 
@@ -32,8 +34,9 @@
 Proposed domain mapping: Enterprise Reference to Shared Services; Personal Lines
 and Commercial Lines to Insurance with corresponding subdomains; Claims to
 Claims; Legal and Finance & Reinsurance to Corporate Services; Actuarial Risk
-to Risk; Enterprise Analytics to Enterprise Insights. Domain assignments do not
-grant or restrict item access.
+to Risk; Enterprise Analytics to Enterprise Insights; and Marketing to
+Marketing & Distribution. Domain assignments do not grant or restrict item
+access.
 
 Use schema-enabled lakehouses with Bronze/Silver/Gold layers where appropriate;
 do not create three workspaces per department by default. Split engineering and

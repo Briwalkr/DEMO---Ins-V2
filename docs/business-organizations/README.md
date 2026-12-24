@@ -4,8 +4,8 @@
 
 Zava is a fictional US property-and-casualty insurer offering personal auto,
 homeowners, and commercial property/other commercial insurance. Complexity comes
-from business relationships, temporal dependencies, and governance, not workspace
-count. All people, companies, documents, and events are synthetic.
+from business relationships, temporal dependencies, and governance. All people,
+companies, documents, and events are synthetic.
 
 The first story connects a homeowner fire-claim experience to a commercial
 renewal decision. Personal Lines changes a repair-versus-replace settlement rule;
@@ -35,13 +35,14 @@ to refine into executable contracts.
 | Actuarial & Risk / chief actuary delegate | Valuation snapshot and catastrophe exposure assessment | ValuationDate + ClaimId; AssessmentId | Finance and approved portfolio analytics |
 | Finance & Reinsurance / finance controller | Accounting entry and recovery transaction | EntryId; RecoveryId; source PaymentId/ClaimId | Authorized reconciliation and aggregate Analytics |
 | Enterprise Analytics / enterprise insights owner | Cross-LOB retention evidence and executive aggregates | RenewalId + EvidenceVersion; aggregate period/segment | Authorized cross-LOB analyst; executives receive aggregates, not complaint detail |
+| Marketing / Campaign Analytics product owner (role TBD) | Campaign Analytics product (definition pending) | Keys and versioning TBD | Consumer purpose and approved consumers to be defined in the scenario specification |
 
 Distribution remains a business relationship (agent/book of business) even
 though it is not a workspace. Enterprise Reference stewards agent identity;
 LOBs own policy-to-agent assignments. Do not reintroduce a Distribution sync
 root to model it.
 
-Platform administration is a technical responsibility across the eight
+Platform administration is a technical responsibility across the nine
 workspaces; its source automation lives under [platform](../../platform/README.md).
 A future Platform Operations workspace may isolate monitoring/run metadata.
 External Partner Exchange remains future scope; no external access is implied.
@@ -101,9 +102,10 @@ ontology algorithm, to connect source customers. The local
 an explicitly bounded synthetic match rule; it is not production identity proof.
 
 The [source-demo integration inventory](../architecture/source-demo-integration.md)
-maps DataGen's 14-department corporate hierarchy onto the eight current workspace
-boundaries without creating extra workspaces. Marketing remains a simulated
-source and Customer 360 consumer, not a competing master.
+maps DataGen's 14-department corporate hierarchy onto the nine current workspace
+boundaries without changing the hierarchy identifiers. Marketing has a workspace
+for the planned Campaign Analytics scenario and remains a Customer 360 consumer,
+not a competing identity master.
 
 The planned ontology expresses typed entities and relationships over approved
 products. Its proposed paths, temporal rules, and negative controls are in the

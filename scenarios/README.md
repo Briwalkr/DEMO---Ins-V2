@@ -12,6 +12,12 @@ First business vertical slice:
   settlement rule -> homeowner claim complaint -> shared decision maker ->
   commercial nonrenewal. Demonstrates identity, ontology, and governed evidence.
 
+Planned Marketing scenario:
+
+- Campaign Analytics will use the [Marketing workspace](../workspaces/marketing/).
+  Its scenario definition and product contracts will be added from the source demo;
+  no behavior or schema is specified here yet.
+
 Subsequent reserved stories:
 
 - [hurricane](hurricane/)
@@ -20,7 +26,7 @@ Subsequent reserved stories:
 
 Governed sharing is a cross-cutting access story: an agent sees only their book,
 while corporate consumers see approved aggregates. External Partner Exchange is
-future scope, not a ninth workspace.
+future scope, not an additional workspace.
 
 Master Customer and fire-claim/churn have local data-generation checks; the
 Fabric ontology/report experience and other stories remain designs/placeholders.
