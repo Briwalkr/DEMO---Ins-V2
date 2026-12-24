@@ -5,7 +5,7 @@ defines the required version-controlled manifest, not an executable deployment.
 Do not invent resource IDs or named owners to fill missing information.
 
 Use `wksp_Zava_<domain>_<purpose>_<environment>` as the workspace naming
-pattern, with explicit mappings for the eight logical
+pattern, with explicit mappings for the nine logical
 [workspace roots](../../workspaces/README.md). Keep Build and Demo distinct;
 do not provision full Dev/Test/Demo sets by default.
 

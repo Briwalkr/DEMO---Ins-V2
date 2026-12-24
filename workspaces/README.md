@@ -13,6 +13,7 @@ branch. Do not connect a workspace to this parent directory.
 | Actuarial Risk | [actuarial-risk](actuarial-risk/) |
 | Finance & Reinsurance | [finance-reinsurance](finance-reinsurance/) |
 | Enterprise Analytics | [enterprise-analytics](enterprise-analytics/) |
+| Marketing | [marketing](marketing/) |
 
 These are logical boundaries, not provisioned workspace names or IDs.
 No live connections have been made.

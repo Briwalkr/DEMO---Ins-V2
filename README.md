@@ -25,7 +25,7 @@ records how the five standalone repos map into this platform.
 
 | Path | Responsibility |
 | --- | --- |
-| [workspaces](workspaces/README.md) | Eight isolated Fabric workspace sync roots |
+| [workspaces](workspaces/README.md) | Nine isolated Fabric workspace sync roots |
 | [contracts](contracts/README.md) | Shared entity definitions and producer/consumer agreements |
 | [synthetic-data](synthetic-data/README.md) | Deterministic generators, configuration, and validation |
 | [platform](platform/README.md) | Provisioning, deployment, environment configuration, and monitoring |
@@ -57,7 +57,7 @@ data generators, or deployment scripts exist yet. An offline
 and its focused tests do not validate or deploy Fabric resources. There is
 deliberately no deployment or CI workflow that claims otherwise.
 
-The eight workspace folders and five scenario folders reserve boundaries;
+The workspace folders and scenario folders reserve logical roots and stories;
 they do not imply that anything has been provisioned. Replace a workspace's
 `.gitkeep` placeholder when its first Fabric-generated definition is committed.
 

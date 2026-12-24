@@ -24,7 +24,7 @@
   Use the shared generator/crosswalk/policy registry rather than independent IDs
   or source-specific random populations. Marketing Customer 360 is not the master.
 - Preserve `configuration/hierarchy.json` reference IDs, separating the 14 business
-  departments from the eight workspace boundaries. The full path is
+  departments from the nine workspace boundaries. The full path is
   `synthetic-data/configuration/hierarchy.json`.
 - Never feed `ground-truth` outputs to mastering, consumer sources, models, or
   business explanations. Ground truth exists only for generator evaluation.
@@ -48,9 +48,9 @@
 
 - `workspaces/<domain>/` is a Fabric Git sync root. Store only Fabric-generated
   item definitions there; `.gitkeep` temporarily reserves an empty root.
-- The eight domains are `enterprise-reference`, `personal-lines`,
+- The nine domains are `enterprise-reference`, `personal-lines`,
   `commercial-lines`, `claims`, `legal`, `actuarial-risk`,
-  `finance-reinsurance`, and `enterprise-analytics`.
+  `finance-reinsurance`, `enterprise-analytics`, and `marketing`.
 - Do not place shared scripts, READMEs, generated data, or CI files inside sync
   roots. Keep domain documentation under `docs/business-organizations/`.
 - Shared entity contracts belong under `contracts/`; deterministic generators,
@@ -63,8 +63,9 @@
   ASCII letters, digits, and underscores in components. Convert logical domain
   hyphens to underscores in workspace names, not repository folder names.
   Follow `platform/environments/README.md` for mappings and connection guidance.
-- Keep eight workspace boundaries for now. Platform Operations and External
-  Partner Exchange are future options, not additional sync roots.
+- Keep the nine workspace boundaries, including Marketing for Campaign Analytics.
+  Platform Operations and External Partner Exchange are future options, not
+  additional sync roots.
 - Use Build and Demo as separate live targets once provisioned. Do not create
   per-department Bronze/Silver/Gold workspaces by default; prefer layers within
   schema-enabled domain lakehouses where applicable.

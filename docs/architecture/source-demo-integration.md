@@ -60,10 +60,12 @@ and `PROD_0005` (Commercial Property) retain their meaning. Company `Co_001`
 follows the company notebook. Reference classification does not move claims
 ownership out of Claims.
 
-Keep eight workspace roots. Marketing is currently a simulated source under
-synthetic-data, with its future curated consumption in Enterprise Analytics;
-there is no new Marketing workspace or silent relocation of source ownership.
-Legal remains separate from Claims even though its fixtures reference claims.
+Keep nine workspace roots. Marketing's current source fixtures remain under
+synthetic-data, while the new Marketing workspace is reserved for the Campaign
+Analytics scenario. Its scenario definition and product contracts are pending;
+do not infer them from the workspace addition. Marketing remains a consumer of
+the Enterprise Reference identity crosswalk, not a competing master. Legal
+remains separate from Claims even though its fixtures reference claims.
 
 The inherited recognizable flagship names are explicitly fictional aliases:
 Marketing `John D. Rockefeller`, Personal `John Rockefeller`, Commercial contact
